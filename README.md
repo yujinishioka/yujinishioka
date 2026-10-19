@@ -13,10 +13,6 @@ Trabalho com projetos desde Landing Pages à Microsserviços SAP. Proativo e com
     <img src="https://github-readme-stats-sepia-zeta-84.vercel.app/api?username=yujinishioka&show_icons=true&theme=dark&include_all_commits=true&count_private=true&cache_seconds=86400" alt="yujinishioka stats"/>
 </div>
 
-<div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=yujinishioka&theme=tokyo-night" alt="yujinishioka contributions"/>
-</div>
-
 ---
 
 ## Minhas Redes:
