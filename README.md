@@ -2,7 +2,7 @@
 
 **Senior Fullstack Developer** based in São Paulo, Brazil, building scalable web products with **Next.js, TypeScript, Node.js and Python**, and shipping them on **AWS**.
 
-I have 5 years of experience across agencies and product teams. I'm currently at **[LegisBrasil.IA](https://legisbrasil.ia)**, working on an AI-powered legal platform: RAG pipelines, AI agents, multi-tenant architecture and infrastructure as code.
+I have 5 years of experience across agencies and product teams. I'm currently building an AI-powered SaaS platform: RAG pipelines, AI agents, multi-tenant architecture and infrastructure as code.
 
 ## 🔭 What I'm focused on
 
@@ -57,7 +57,7 @@ Fullstack 360 at Rocketseat College of Technology · Systems Analysis and Develo
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://yujinishioka-portfolio.vercel.app/en)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:yuu.nishioka@outlook.com)
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=yujinishioka&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yujinishioka&layout=compact&hide_border=true" alt="Top languages" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats-sepia-zeta-84.vercel.app/api/top-langs/?username=yujinishioka&exclude_repo=disruptive-architectures,ai-chatbot&show_icons=true&layout=compact&langs_count=8&theme=dark&cache_seconds=86400" alt="Top languages" />
+  <img src="https://github-readme-stats-sepia-zeta-84.vercel.app/api?username=yujinishioka&show_icons=true&theme=dark&include_all_commits=true&count_private=true&cache_seconds=86400" alt="GitHub stats" />
+</div>
