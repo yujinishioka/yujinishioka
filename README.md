@@ -1,81 +1,63 @@
-# Vinicius Yuji Nishioka
+# Hi, I'm Vinicius Yuji Nishioka 👋
 
-**Desenvolvedor Full Stack** de Next.js, Angular, Node.js e Laravel. Tecnólogo em Análise e Desenvolvimento de Sistemas pela **FIAP**. Ao longo de minha carreira trabalhei no desenvolvimento e manutenção de projetos focados em Next.js com estilização em Tailwind e SASS, integração com API REST e GraphQL com base em Node.js e integração com banco de dados SQL Server e Postgres, customização de CMS com WordPress em linguagem PHP e metodologia ageis com uso de Jira e Trello.
+**Senior Fullstack Developer** based in São Paulo, Brazil, building scalable web products with **Next.js, TypeScript, Node.js and Python**, and shipping them on **AWS**.
 
-Trabalho com projetos desde Landing Pages à Microsserviços SAP. Proativo e com determinação para evoluir e entender os problemas reais dos clientes, sinta-se livre em me contatar para conversar, indicar e trocar network.
+I have 5 years of experience across agencies and product teams. I'm currently at **[LegisBrasil.IA](https://legisbrasil.ia)**, working on an AI-powered legal platform: RAG pipelines, AI agents, multi-tenant architecture and infrastructure as code.
 
----
+## 🔭 What I'm focused on
 
-## Estatísticas Github
+- **Applied AI:** RAG with Qdrant and OpenAI embeddings, agents with Agno, tracing with OpenTelemetry and Arize Phoenix
+- **Cloud and infrastructure:** AWS (ECS Fargate, RDS, SQS, CloudFront) provisioned with Terraform, CI/CD with GitHub Actions
+- **Frontend performance:** Next.js (SSR/SSG), accessibility, SEO and reusable component libraries
 
-<div align="center">
-    <img src="https://github-readme-stats-sepia-zeta-84.vercel.app/api/top-langs/?username=yujinishioka&exclude_repo=disruptive-architectures,ai-chatbot&show_icons=true&layout=compact&langs_count=8&theme=dark&cache_seconds=86400" alt="yujinishioka top langs"/>
-    <img src="https://github-readme-stats-sepia-zeta-84.vercel.app/api?username=yujinishioka&show_icons=true&theme=dark&include_all_commits=true&count_private=true&cache_seconds=86400" alt="yujinishioka stats"/>
-</div>
+## 🛠️ Tech stack
 
----
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-## Minhas Redes:
+**Frontend:** Next.js, React, Angular, TypeScript, Tailwind CSS, SASS, MUI
+**Backend:** Node.js, NestJS, Python, Laravel, ASP.NET Core, REST, GraphQL
+**Applied AI:** RAG, Qdrant, embeddings, OpenAI, Anthropic, Agno, OpenTelemetry, Arize Phoenix
+**Data:** PostgreSQL, SQL Server, MySQL, MongoDB, Redis/Valkey, Prisma, Sequelize
+**DevOps:** AWS, Terraform, Docker, GitHub Actions, Vercel, Grafana
+**Testing:** Jest, Vitest, Testing Library, pytest
 
-<div align="center">
-    <a href="https://www.linkedin.com/in/yuji-nishioka/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+## 📈 Highlights
 
----
+- Cut API response times by up to **60%** by refactoring critical production endpoints
+- Built a reusable React component library that sped up new feature delivery by **50%+**
+- Optimized pages to score **90+ on PageSpeed Insights**
+- Delivered high-traffic projects such as **Farol Santander**
 
-## 🎮 Meus Projetos e Portfolio
+## 🚀 Projects
 
-### 🔹 Portfolio
+- **[Portfolio](https://yujinishioka-portfolio.vercel.app/en)**: personal site built with Next.js and deployed on Vercel
+- **RPG Manager**: tabletop RPG campaign manager built to practice Next.js and TypeScript
+- **Games Manager**: game library manager built with ASP.NET and SQL (Neon)
 
-📌 **Tecnologias**: Next.js, Vercel
+## 🎓 Education
 
-📌 **Descrição**: Desenvolvido em Next.js para mostrar um pouco dos sites em que trabalhei.
+Fullstack 360 at Rocketseat College of Technology · Systems Analysis and Development at FIAP
 
-🔗 [Acesse o meu portfolio](https://yujinishioka-portfolio.vercel.app/pt)
+## 📫 Let's connect
 
-### 🔹 [Gerenciador de RPG de Mesa](https://github.com/yujinishioka/rpg-manager)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuji-nishioka/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://yujinishioka-portfolio.vercel.app/en)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:yuu.nishioka@outlook.com)
 
-📌 **Tecnologias**: Next.js, NoSQL, Vercel
-
-📌 **Descrição**: Projeto para gerenciar campanhas de RPG de mesa, permitindo organizar personagens, histórias e regras.
-
-🔗 [Acesse o projeto em staging](https://rpg-manager-chi.vercel.app)
-
----
-
-### 🔹 [Gerenciador de Jogos](https://github.com/yujinishioka/games-manager-asp-net)
-
-📌 **Tecnologias**: ASP.NET, SQL, Neon.tech
-
-📌 **Descrição**: Aplicação para gerenciamento de uma biblioteca de jogos, com integração a um banco de dados relacional SQL hospedado na plataforma **Neon**.
-
----
-
-## Linguagens e Ferramentas:
-
-<div align="center">
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/trello/trello-plain.svg"></code>
-</div>
-
-## Atualmente estudando sobre:
-
-<div align="center">
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"></code>
-    <code><img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg"></code>
-</div>
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=yujinishioka&show_icons=true&hide_border=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yujinishioka&layout=compact&hide_border=true" alt="Top languages" />
+</p>
